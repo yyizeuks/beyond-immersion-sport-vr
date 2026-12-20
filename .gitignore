@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.env*
+~$*
+*.docx
+*.pdf
+*.pem
+~*
+checks/
+pipeline/data/
+pipeline/out*/
+*AuthorOnly*
+*prepared.json
+*.key
+.DS_Store
