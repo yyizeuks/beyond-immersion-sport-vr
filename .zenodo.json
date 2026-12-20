@@ -1,0 +1,29 @@
+{
+  "title": "Data and code for “Beyond Immersion: Mapping User Experience and Task Evaluation in Sport-Related Virtual Reality Research”",
+  "upload_type": "dataset",
+  "description": "This dataset accompanies the literature map “Beyond Immersion: Mapping User Experience and Task Evaluation in Sport-Related Virtual Reality Research”. It contains 2,647 records of sport-related virtual reality research through October 2026. The analysis covers 12 topics. Lexical indicators describe reporting in the 2,297 records with English abstracts. The workbook provides screening decisions for 3,498 records, indicator dictionaries, topic assignments and diagnostics. The code archive includes the analysis pipeline, model outputs and reporting checks. The derived data support reaggregation. Source abstracts and processed texts are excluded under database terms, so refitting the topic models requires separate access to the original sources. Author-created data are licensed under CC BY 4.0 and original analysis code under MIT. Third-party materials remain subject to their respective terms.",
+  "creators": [
+    {
+      "name": "Lee, Jea Woog",
+      "affiliation": "College of Sport Sciences, Chung-Ang University",
+      "orcid": "0000-0001-8112-407X"
+    },
+    {
+      "name": "Han, Doug Hyun",
+      "affiliation": "Department of Psychiatry, Chung-Ang University Hospital",
+      "orcid": "0000-0002-8314-0767"
+    }
+  ],
+  "keywords": [
+    "virtual reality",
+    "sport",
+    "human–computer interaction",
+    "user experience",
+    "task evaluation",
+    "topic modeling",
+    "skill transfer"
+  ],
+  "license": "cc-by-4.0",
+  "version": "1.0.0",
+  "notes": "CC BY 4.0 covers the original derived data. The original analysis scripts are released under the MIT License. See LICENSE.md for scope and third-party exclusions."
+}
